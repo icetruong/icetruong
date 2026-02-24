@@ -1,3 +1,7 @@
+## Hi there 👋 I'm Ice Truong
+
+### 💻 Backend Engineer
+
 # 💫 About Me:
 🔭 Improving my Java backend skills and building Spring Boot REST APIs.<br>👯 Backend projects and system design discussions.<br>🎓 Studying **Software Engineering** at **Da Nang University of Technology (DUT)**. <br>
 
